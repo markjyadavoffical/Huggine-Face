@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.cache/
+*.log
+generated_images/  # Folder for output images if added
+.DS_Store
